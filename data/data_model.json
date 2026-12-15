@@ -1,0 +1,216 @@
+{
+  "_catatan": "Spesifikasi dasar (kapasitas baterai, tahun rilis, cc, RAM/storage standar, sebagian masa update, dan interval servis) mengacu pada rujukan pabrikan yang dirangkum di referensi_pabrikan.md. Nilai siklus_ke_70 (kecuali ekstrapolasi linier dari klaim siklus resmi Apple, Google Pixel, dan Vivo), umur_km_normal, umur_tahun_normal, dan masa_update_os_tahun Windows tetap merupakan asumsi/ekstrapolasi model aturan. Kolom opsional bulan_rilis (1-12) dipakai untuk menghitung akhir masa update HP; bila kosong, dipakai 1 Januari.",
+  "hp": {
+    "Infinix": {
+      "Smart 8": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 11, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "Hot 50": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 9, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "Zero 30 4G": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 10, "masa_update_tahun": 2, "siklus_ke_70": 1350},
+      "Note 40": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "GT 20 Pro": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 4, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Note 50": {"kelas": "mid", "kapasitas_mah": 5200, "tahun_rilis": 2025, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1350}
+    },
+    "Samsung": {
+      "A12": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2020, "bulan_rilis": 11, "masa_update_tahun": 4, "siklus_ke_70": 1100},
+      "A22": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2021, "bulan_rilis": 6, "masa_update_tahun": 4, "siklus_ke_70": 1100},
+      "A32": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2021, "bulan_rilis": 2, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "A05s": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 10, "masa_update_tahun": 4, "siklus_ke_70": 1100},
+      "A06": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 8, "masa_update_tahun": 4, "siklus_ke_70": 1100},
+      "A15": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 12, "masa_update_tahun": 5, "siklus_ke_70": 1100},
+      "A16": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 10, "masa_update_tahun": 6, "siklus_ke_70": 1100},
+      "A25": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 12, "masa_update_tahun": 5, "siklus_ke_70": 1350},
+      "A34": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 3, "masa_update_tahun": 5, "siklus_ke_70": 1350},
+      "A35": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 3, "masa_update_tahun": 5, "siklus_ke_70": 1350},
+      "A54": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 3, "masa_update_tahun": 5, "siklus_ke_70": 1350},
+      "A55": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 3, "masa_update_tahun": 5, "siklus_ke_70": 1350},
+      "S23 FE": {"kelas": "flagship", "kapasitas_mah": 4500, "tahun_rilis": 2023, "bulan_rilis": 10, "masa_update_tahun": 5, "siklus_ke_70": 1600},
+      "S23": {"kelas": "flagship", "kapasitas_mah": 3900, "tahun_rilis": 2023, "bulan_rilis": 2, "masa_update_tahun": 5, "siklus_ke_70": 1600},
+      "S24": {"kelas": "flagship", "kapasitas_mah": 4000, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 7, "siklus_ke_70": 1600},
+      "S24 Ultra": {"kelas": "flagship", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 7, "siklus_ke_70": 1600},
+      "Z Flip6": {"kelas": "flagship", "kapasitas_mah": 4000, "tahun_rilis": 2024, "bulan_rilis": 7, "masa_update_tahun": 7, "siklus_ke_70": 1600},
+      "A56": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2025, "bulan_rilis": 3, "masa_update_tahun": 6, "siklus_ke_70": 1350},
+      "S25": {"kelas": "flagship", "kapasitas_mah": 4000, "tahun_rilis": 2025, "bulan_rilis": 1, "masa_update_tahun": 7, "siklus_ke_70": 1600},
+      "A17": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2025, "bulan_rilis": 8, "masa_update_tahun": 6, "siklus_ke_70": 1100},
+      "A36": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2025, "bulan_rilis": 3, "masa_update_tahun": 6, "siklus_ke_70": 1350},
+      "S25 Ultra": {"kelas": "flagship", "kapasitas_mah": 5000, "tahun_rilis": 2025, "bulan_rilis": 1, "masa_update_tahun": 7, "siklus_ke_70": 1600},
+      "A05": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 4, "siklus_ke_70": 1100}
+    },
+    "Xiaomi": {
+      "Redmi Note 10": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2021, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Redmi Note 11": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2022, "bulan_rilis": 2, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Redmi Note 12": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Redmi 12": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 8, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "Redmi 13C": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 11, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "Redmi 14C": {"kelas": "entry", "kapasitas_mah": 5160, "tahun_rilis": 2024, "bulan_rilis": 8, "masa_update_tahun": 4, "siklus_ke_70": 1100},
+      "POCO M6 Pro": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 2, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Redmi Note 13": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "Redmi Note 13 Pro": {"kelas": "mid", "kapasitas_mah": 5100, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "POCO X6": {"kelas": "mid", "kapasitas_mah": 5100, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "POCO X6 Pro": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "Xiaomi 14": {"kelas": "flagship", "kapasitas_mah": 4610, "tahun_rilis": 2024, "bulan_rilis": 2, "masa_update_tahun": 5, "siklus_ke_70": 1600},
+      "Redmi Note 14": {"kelas": "mid", "kapasitas_mah": 5500, "tahun_rilis": 2025, "bulan_rilis": 1, "masa_update_tahun": 6, "siklus_ke_70": 1350},
+      "Redmi Note 14 Pro": {"kelas": "mid", "kapasitas_mah": 5110, "tahun_rilis": 2025, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "Xiaomi 15": {"kelas": "flagship", "kapasitas_mah": 5240, "tahun_rilis": 2025, "bulan_rilis": 3, "masa_update_tahun": 5, "siklus_ke_70": 1600},
+      "POCO F6": {"kelas": "flagship", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 5, "masa_update_tahun": 4, "siklus_ke_70": 1600}
+    },
+    "Realme": {
+      "Note 50": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "C55": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "C65": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 4, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "C67": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 12, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "Realme 12": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Realme 13 Pro": {"kelas": "mid", "kapasitas_mah": 5200, "tahun_rilis": 2024, "bulan_rilis": 7, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "C75": {"kelas": "entry", "kapasitas_mah": 6000, "tahun_rilis": 2024, "bulan_rilis": 11, "masa_update_tahun": 3, "siklus_ke_70": 1100}
+    },
+    "Oppo": {
+      "A18": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "A38": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "A58": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 7, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "A78": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 7, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "Reno 11": {"kelas": "mid", "kapasitas_mah": 4700, "tahun_rilis": 2024, "bulan_rilis": 1, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "Reno 12": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 6, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "Reno 13": {"kelas": "mid", "kapasitas_mah": 5600, "tahun_rilis": 2024, "bulan_rilis": 11, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "A60": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 4, "masa_update_tahun": 3, "siklus_ke_70": 1100}
+    },
+    "Vivo": {
+      "Y17s": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 3, "siklus_ke_70": 1100},
+      "Y27s": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 11, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "Y28": {"kelas": "entry", "kapasitas_mah": 6000, "tahun_rilis": 2024, "bulan_rilis": 5, "masa_update_tahun": 3, "siklus_ke_70": 2400},
+      "V29": {"kelas": "mid", "kapasitas_mah": 4600, "tahun_rilis": 2023, "bulan_rilis": 8, "masa_update_tahun": 3, "siklus_ke_70": 1350},
+      "V30": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 3, "masa_update_tahun": 3, "siklus_ke_70": 2400},
+      "V40": {"kelas": "mid", "kapasitas_mah": 5500, "tahun_rilis": 2024, "bulan_rilis": 6, "masa_update_tahun": 4, "siklus_ke_70": 1350},
+      "V50": {"kelas": "mid", "kapasitas_mah": 6000, "tahun_rilis": 2025, "bulan_rilis": 2, "masa_update_tahun": 3, "siklus_ke_70": 1350}
+    },
+    "Apple": {
+      "iPhone 11": {"kelas": "flagship", "kapasitas_mah": 3110, "tahun_rilis": 2019, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 750},
+      "iPhone 12": {"kelas": "flagship", "kapasitas_mah": 2815, "tahun_rilis": 2020, "bulan_rilis": 10, "masa_update_tahun": 6, "siklus_ke_70": 750},
+      "iPhone 13": {"kelas": "flagship", "kapasitas_mah": 3227, "tahun_rilis": 2021, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 750},
+      "iPhone 14": {"kelas": "flagship", "kapasitas_mah": 3279, "tahun_rilis": 2022, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 750},
+      "iPhone 15": {"kelas": "flagship", "kapasitas_mah": 3349, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone 15 Pro": {"kelas": "flagship", "kapasitas_mah": 3274, "tahun_rilis": 2023, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone 16": {"kelas": "flagship", "kapasitas_mah": 3561, "tahun_rilis": 2024, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone 16e": {"kelas": "flagship", "kapasitas_mah": 4005, "tahun_rilis": 2025, "bulan_rilis": 2, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone 17": {"kelas": "flagship", "kapasitas_mah": 3692, "tahun_rilis": 2025, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone 17 Pro": {"kelas": "flagship", "kapasitas_mah": 3988, "tahun_rilis": 2025, "bulan_rilis": 9, "masa_update_tahun": 6, "siklus_ke_70": 1500},
+      "iPhone XR": {"kelas": "flagship", "kapasitas_mah": 2942, "tahun_rilis": 2018, "bulan_rilis": 10, "masa_update_tahun": 6, "siklus_ke_70": 750}
+    },
+    "Tecno": {
+      "Spark 20": {"kelas": "entry", "kapasitas_mah": 5000, "tahun_rilis": 2023, "bulan_rilis": 12, "masa_update_tahun": 2, "siklus_ke_70": 1100},
+      "Pova 6": {"kelas": "mid", "kapasitas_mah": 6000, "tahun_rilis": 2024, "bulan_rilis": 4, "masa_update_tahun": 2, "siklus_ke_70": 1350},
+      "Camon 30": {"kelas": "mid", "kapasitas_mah": 5000, "tahun_rilis": 2024, "bulan_rilis": 5, "masa_update_tahun": 3, "siklus_ke_70": 1350}
+    },
+    "Google": {
+      "Pixel 7": {"kelas": "flagship", "kapasitas_mah": 4355, "tahun_rilis": 2022, "bulan_rilis": 10, "masa_update_tahun": 5, "siklus_ke_70": 1200},
+      "Pixel 8": {"kelas": "flagship", "kapasitas_mah": 4575, "tahun_rilis": 2023, "bulan_rilis": 10, "masa_update_tahun": 7, "siklus_ke_70": 1200},
+      "Pixel 8a": {"kelas": "mid", "kapasitas_mah": 4492, "tahun_rilis": 2024, "bulan_rilis": 5, "masa_update_tahun": 7, "siklus_ke_70": 1500},
+      "Pixel 9": {"kelas": "flagship", "kapasitas_mah": 4700, "tahun_rilis": 2024, "bulan_rilis": 8, "masa_update_tahun": 7, "siklus_ke_70": 1500},
+      "Pixel 9a": {"kelas": "mid", "kapasitas_mah": 5100, "tahun_rilis": 2025, "bulan_rilis": 4, "masa_update_tahun": 7, "siklus_ke_70": 1500}
+    }
+  },
+  "panci_listrik": {
+    "Advance": {
+      "C-310": {"kelas": "low-watt", "daya_watt": 400, "kapasitas_liter": 1.6, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "C-350": {"kelas": "low-watt", "daya_watt": 400, "kapasitas_liter": 1.5, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 3, "interval_rawat_bulan": 1}
+    },
+    "Han River": {
+      "HRLG01": {"kelas": "standar", "daya_watt": 650, "kapasitas_liter": 1.8, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "HRDZG01": {"kelas": "standar", "daya_watt": 650, "kapasitas_liter": 2.0, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1}
+    },
+    "GM Bear": {
+      "1229": {"kelas": "low-watt", "daya_watt": 450, "kapasitas_liter": 1.2, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "P0259": {"kelas": "low-watt", "daya_watt": 450, "kapasitas_liter": 1.2, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 3, "interval_rawat_bulan": 1}
+    },
+    "Gaabor": {
+      "GR-N15A": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.5, "lapisan_pabrik": "Grape Food-Grade Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "EC-30M01A": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 3.0, "lapisan_pabrik": "Food-Grade Non-Stick", "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    },
+    "GOTO": {
+      "Hopo": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.8, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "Otis": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.8, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "Oliver": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 2.0, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "Micha": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.8, "lapisan_pabrik": "Non-Stick Coating", "umur_tahun_standar": 3, "interval_rawat_bulan": 1}
+    },
+    "Samono": {
+      "SW-DG03": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.5, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "SW-DG01P": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.2, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "SW-DG04": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.5, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "SW-DG06": {"kelas": "jumbo", "daya_watt": 1000, "kapasitas_liter": 3.0, "lapisan_pabrik": "Keramik Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    },
+    "BOLDe": {
+      "Picanto": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.2, "lapisan_pabrik": "Stainless SUS 304", "umur_tahun_standar": 5, "interval_rawat_bulan": 1},
+      "Fiesta": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.2, "lapisan_pabrik": "Stainless SUS 304", "umur_tahun_standar": 5, "interval_rawat_bulan": 1},
+      "Milano": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.8, "lapisan_pabrik": "Stainless SUS 304", "umur_tahun_standar": 5, "interval_rawat_bulan": 1}
+    },
+    "Denpoo": {
+      "KESK 4033": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.2, "lapisan_pabrik": "Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    },
+    "Maspion": {
+      "MEC 1750": {"kelas": "low-watt", "daya_watt": 400, "kapasitas_liter": 1.0, "lapisan_pabrik": "Non-Stick Teflon", "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "MEC 2750": {"kelas": "low-watt", "daya_watt": 400, "kapasitas_liter": 2.0, "lapisan_pabrik": "Non-Stick Teflon", "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    },
+    "Cypruz": {
+      "FP-1300": {"kelas": "standar", "daya_watt": 600, "kapasitas_liter": 1.8, "lapisan_pabrik": "Marble Keramik Anti-Lengket", "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    }
+  },
+  "laptop": {
+    "Asus": {
+      "Vivobook": {"kelas": "mid", "tahun_rilis": 2022, "bulan_rilis": 6, "kapasitas_wh": 42, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Vivobook Go 14": {"kelas": "basic", "tahun_rilis": 2023, "bulan_rilis": 1, "kapasitas_wh": 42, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "Zenbook 14 OLED": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 75, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "TUF Gaming A15": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 3, "kapasitas_wh": 90, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "ROG Zephyrus G14": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 73, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8}
+    },
+    "Acer": {
+      "Aspire 3": {"kelas": "basic", "tahun_rilis": 2022, "bulan_rilis": 6, "kapasitas_wh": 36, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "Aspire 5": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 8, "kapasitas_wh": 50, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Swift Go 14": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 65, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "Nitro V 15": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 9, "kapasitas_wh": 57, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8}
+    },
+    "Lenovo": {
+      "IdeaPad Slim 3": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 6, "kapasitas_wh": 47, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "IdeaPad Slim 5": {"kelas": "mid", "tahun_rilis": 2024, "bulan_rilis": 11, "kapasitas_wh": 55, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "ThinkPad E14": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 5, "kapasitas_wh": 57, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "LOQ 15": {"kelas": "mid", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 60, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "IdeaPad 3": {"kelas": "basic", "tahun_rilis": 2021, "bulan_rilis": 6, "kapasitas_wh": 45, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "ThinkPad T14 Gen 1": {"kelas": "premium", "tahun_rilis": 2020, "bulan_rilis": 5, "kapasitas_wh": 50, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "ThinkPad T14 Gen 2": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 3, "kapasitas_wh": 50, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "ThinkPad X1 Carbon Gen 9": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 2, "kapasitas_wh": 57, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "Legion 5": {"kelas": "mid", "tahun_rilis": 2021, "bulan_rilis": 5, "kapasitas_wh": 60, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8}
+    },
+    "HP": {
+      "14": {"kelas": "basic", "tahun_rilis": 2022, "bulan_rilis": 7, "kapasitas_wh": 41, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "Pavilion Plus 14": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 10, "kapasitas_wh": 68, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Victus 15": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 5, "kapasitas_wh": 70, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Envy x360 14": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 4, "kapasitas_wh": 59, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "EliteBook 835 G8": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 3, "kapasitas_wh": 53, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "EliteBook 840 G8": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 3, "kapasitas_wh": 53, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "EliteBook 845 G8": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 4, "kapasitas_wh": 53, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "ProBook 445 G8": {"kelas": "mid", "tahun_rilis": 2021, "bulan_rilis": 1, "kapasitas_wh": 45, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8}
+    },
+    "Apple": {
+      "MacBook Air M1": {"kelas": "premium", "tahun_rilis": 2020, "bulan_rilis": 11, "kapasitas_wh": 50, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7},
+      "MacBook Air M2": {"kelas": "premium", "tahun_rilis": 2022, "bulan_rilis": 7, "kapasitas_wh": 53, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7},
+      "MacBook Air M3": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 3, "kapasitas_wh": 53, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7},
+      "MacBook Pro 14 M3": {"kelas": "premium", "tahun_rilis": 2023, "bulan_rilis": 10, "kapasitas_wh": 70, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7},
+      "MacBook Pro 14 M4": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 11, "kapasitas_wh": 72, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7},
+      "MacBook Air M4": {"kelas": "premium", "tahun_rilis": 2025, "bulan_rilis": 3, "kapasitas_wh": 54, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1500, "masa_update_os_tahun": 7}
+    },
+    "Dell": {
+      "Inspiron 15": {"kelas": "basic", "tahun_rilis": 2023, "bulan_rilis": 5, "kapasitas_wh": 41, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "XPS 13": {"kelas": "premium", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 55, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8},
+      "Latitude 5420": {"kelas": "mid", "tahun_rilis": 2021, "bulan_rilis": 1, "kapasitas_wh": 42, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Latitude 5430": {"kelas": "mid", "tahun_rilis": 2022, "bulan_rilis": 4, "kapasitas_wh": 58, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "Latitude 7420": {"kelas": "premium", "tahun_rilis": 2021, "bulan_rilis": 1, "kapasitas_wh": 63, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1400, "masa_update_os_tahun": 8}
+    },
+    "MSI": {
+      "Modern 14": {"kelas": "basic", "tahun_rilis": 2023, "bulan_rilis": 2, "kapasitas_wh": 39, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "Thin 15": {"kelas": "mid", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 52, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8}
+    },
+    "Axioo": {
+      "Hype 5": {"kelas": "basic", "tahun_rilis": 2024, "bulan_rilis": 1, "kapasitas_wh": 46, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8}
+    },
+    "Advan": {
+      "Workpro": {"kelas": "basic", "tahun_rilis": 2023, "bulan_rilis": 8, "kapasitas_wh": 50, "ram_gb_standar": 8, "tipe_storage_standar": "SSD", "siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "Workplus": {"kelas": "mid", "tahun_rilis": 2023, "bulan_rilis": 8, "kapasitas_wh": 58, "ram_gb_standar": 16, "tipe_storage_standar": "SSD", "siklus_ke_70": 1250, "masa_update_os_tahun": 8}
+    }
+  }
+}

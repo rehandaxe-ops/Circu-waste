@@ -1,0 +1,222 @@
+{
+  "_catatan": "Seluruh nilai pengali, umur dasar, dan batas status adalah asumsi berbasis aturan (belum divalidasi data kerusakan nyata).",
+  "batas_tidak_membatasi_bulan": 9999,
+  "hp": {
+    "batas_soh_layak": 70,
+    "degradasi_kalender_persen_per_tahun": 3.5,
+    "redaman_stresor": 0.55,
+    "interval_cek_charger_bulan": 12,
+    "interval_bersih_storage_bulan": 6,
+    "dod_pengali": {"rendah_maks_60": 0.65, "normal_maks_85": 0.8, "penuh_di_atas_85": 1.15},
+    "persen_ngecas_default": 45,
+    "sisa_storage_default": 35,
+    "panas": {"normal": 1.0, "hangat": 1.15, "panas": 1.32},
+    "charger": {"original": 1.0, "non-original": 1.25},
+    "kebiasaan": {"tidak": 1.0, "ya": 1.2},
+    "fast_charging": {"tidak": 1.0, "ya": 1.1},
+    "cas_semalaman": {"tidak": 1.0, "ya": 1.12},
+    "screen_time": {"normal": 1.0, "ringan": 0.9, "berat (>6 jam/hari)": 1.15},
+    "gejala": {"jarang": 1.0, "sering": 0.8, "sangat sering": 0.6},
+    "storage": {"di_atas_30": 1.0, "antara_15_30": 0.9, "di_bawah_15": 0.75},
+    "umur_performa_kelas": {"entry": 3.0, "mid": 4.0, "flagship": 5.0},
+    "fisik": {"jatuh": 0.9, "air": 0.8}
+  },
+  "panci_listrik": {
+    "frekuensi_standar_hari": 1.5,
+    "menit_masak_per_sesi": 25,
+    "rasio_masak_min": 0.7,
+    "rasio_masak_maks": 2.0,
+    "umur_kelistrikan_tahun": 3.5,
+    "umur_lapisan_tahun": 3.0,
+    "interval_cek_pelapis_bulan": 12,
+    "interval_cek_thermostat_bulan": 18,
+    "mode_masak": {"rebus atau kukus berair (wajar)": 1.0, "sering tumis atau goreng panas tinggi": 0.8},
+    "lapisan_panci": {"mulus anti-lengket": 1.0, "mulai baret ringan atau lengket": 0.75, "mengelupas atau berkerak parah": 0.45},
+    "perawatan": {"tepat_waktu": 1.0, "telat_1_2": 0.9, "telat_3_5": 0.8, "telat_lebih_5": 0.7},
+    "cara_cuci": {"cuci lembut saat dingin & dasar kering": 1.0, "sering cuci saat panas atau dasar lembap": 0.75},
+    "listrik": {"stabil langsung ke stopkontak": 1.0, "tegangan naik-turun atau pakai stopkontak cabang": 0.85},
+    "fisik": {"kabel_panas": 0.75, "pernah_kering": 0.65, "dasar_terendam": 0.6}
+  },
+  "laptop": {
+    "batas_soh_layak": 50,
+    "degradasi_kalender_persen_per_tahun": 2.8,
+    "redaman_stresor": 0.55,
+    "interval_bersih_kipas_bulan": 6,
+    "interval_ganti_paste_bulan": 18,
+    "bypass_siklus_tercolok": 0.45,
+    "kalender_tercolok_tanpa_limiter": 1.3,
+    "kalender_charge_limiter": 0.65,
+    "dod_pengali": {"rendah_maks_60": 0.65, "normal_maks_85": 0.8, "penuh_di_atas_85": 1.15},
+    "batas_saran_ganti_baterai_bulan": 6,
+    "persen_ngecas_default": 35,
+    "sisa_storage_default": 35,
+    "ram_terpakai_default": 50,
+    "panas": {"normal": 1.0, "hangat": 1.15, "sering overheat": 1.32},
+    "tercolok": {"tidak": 1.0, "ya": 1.05},
+    "charge_limiter": {"tidak": 1.0, "ya": 0.8},
+    "beban_baterai": {"kantor/kuliah": 1.0, "coding": 1.05, "desain/editing": 1.12, "gaming/rendering": 1.22},
+    "beban_performa": {"kantor/kuliah": 1.0, "coding": 1.0, "desain/editing": 0.95, "gaming/rendering": 0.85},
+    "umur_termal_kelas": {"basic": 5.0, "mid": 6.0, "premium": 7.0},
+    "termal": {"maks_12": 1.0, "antara_13_24": 0.9, "lebih_24": 0.8},
+    "kipas": {"tidak": 1.0, "ya": 0.9},
+    "overheat_pendinginan": 0.85,
+    "umur_storage": {"SSD": 8.0, "HDD": 5.0},
+    "storage": {"di_atas_30": 1.0, "antara_15_30": 0.9, "di_bawah_15": 0.75},
+    "umur_performa_kelas": {"basic": 4.0, "mid": 5.0, "premium": 6.0},
+    "ram": {"maks_4": 0.7, "menengah_8": 1.0, "minimal_16": 1.1, "pakai_tinggi_pengali": 0.85, "batas_ram_terpakai_persen": 85},
+    "gejala": {"jarang": 1.0, "sering": 0.8, "sangat sering": 0.6},
+    "fisik": {"jatuh": 0.9, "tumpah": 0.7, "engsel_layar": 0.9}
+  },
+  "default_per_kelas": {
+    "hp": {
+      "kelas_default": "entry",
+      "entry": {"siklus_ke_70": 1100, "masa_update_tahun": 2},
+      "mid": {"siklus_ke_70": 1350, "masa_update_tahun": 3},
+      "flagship": {"siklus_ke_70": 1600, "masa_update_tahun": 5}
+    },
+    "panci_listrik": {
+      "kelas_default": "standar",
+      "kapasitas_liter_default": 1.5,
+      "lapisan_pabrik_default": "Anti-Lengket",
+      "low-watt": {"daya_watt": 400, "kapasitas_liter": 1.4, "umur_tahun_standar": 3, "interval_rawat_bulan": 1},
+      "standar": {"daya_watt": 600, "kapasitas_liter": 1.6, "umur_tahun_standar": 4, "interval_rawat_bulan": 1},
+      "jumbo": {"daya_watt": 1000, "kapasitas_liter": 3.0, "umur_tahun_standar": 4, "interval_rawat_bulan": 1}
+    },
+    "laptop": {
+      "kelas_default": "mid",
+      "tipe_storage_standar": "SSD",
+      "ram_gb_standar": 8,
+      "basic": {"siklus_ke_70": 1100, "masa_update_os_tahun": 8},
+      "mid": {"siklus_ke_70": 1250, "masa_update_os_tahun": 8},
+      "premium": {"siklus_ke_70": 1400, "masa_update_os_tahun": 8}
+    }
+  },
+  "status": {"aman_di_atas_bulan": 24, "waspada_di_atas_bulan": 6},
+  "status_per_kategori": {
+    "panci_listrik": {"aman_di_atas_bulan": 18, "waspada_di_atas_bulan": 6}
+  },
+  "tarif_listrik_kwh": 1444.7,
+  "harga_unit_baru": {
+    "hp": {"entry": 2000000, "mid": 5500000, "flagship": 15000000},
+    "panci_listrik": {"low-watt": 110000, "standar": 180000, "jumbo": 320000},
+    "laptop": {"basic": 5500000, "mid": 11500000, "premium": 24000000}
+  },
+  "saran": {
+    "hp": {
+      "baterai": ["Kurangi panas saat mengisi daya dan hindari tempat pengisian yang pengap.", "Lepas casing tebal ketika mengisi daya agar suhu baterai cepat turun.", "Hindari bermain game berat sambil mengisi daya agar suhu tidak melonjak.", "Gunakan charger original atau bersertifikat resmi agar tegangan tetap stabil.", "Batasi penggunaan fast charging dan hindari membiarkan HP tercolok 100% semalaman.", "Kurangi screen time intensif di tempat panas agar degradasi baterai melambat."],
+      "software": ["Pasang pembaruan sistem serta keamanan terakhir yang masih tersedia.", "Hindari memasang aplikasi dari luar toko aplikasi resmi jika update sudah berhenti.", "Pertimbangkan cadangan atau migrasi ke perangkat baru untuk aplikasi sensitif seperti perbankan."],
+      "performa": ["Sisakan ruang penyimpanan internal di atas 30% agar sistem tidak melambat.", "Hapus aplikasi yang jarang dipakai serta bersihkan cache secara berkala.", "Gunakan pelindung yang memadai agar perangkat terhindar dari benturan dan cairan."]
+    },
+    "panci_listrik": {
+      "pemanas": ["Jangan memanaskan panci listrik dalam keadaan kosong/kering agar thermostat dan elemen pemanas awet.", "Gunakan daya rendah (Mode I) untuk merebus ringan dan beri jeda pendinginan setelah memasak lama.", "Hindari mencolokkan panci ke stopkontak T-cabang berdaya penuh agar suhu konektor tetap aman."],
+      "lapisan": ["Bersihkan kerak membandel dengan larutan citrun tanpa menggosok paksa memakai sabut kawat.", "Tunggu panci dingin sebelum dicuci agar lapisan anti-lengket atau keramik tidak retak oleh kejutan suhu.", "Gunakan spatula silikon atau kayu agar lapisan dalam panci tetap mulus."],
+      "kelistrikan": ["Pastikan soket pin 3-lubang dan bagian bawah panci benar-benar kering sebelum kabel dicolokkan.", "Segera ganti kabel power atau saklar on-off bila terasa panas, longgar, atau berbau hangus.", "Periksa thermostat bimetal bila panci tidak mau panas atau justru memanas terus tanpa putus otomatis."]
+    },
+    "laptop": {
+      "baterai": ["Aktifkan pembatasan pengisian baterai (misalnya 80%) jika tersedia pada utilitas bawaan.", "Cabut pengisi daya bila baterai sudah penuh atau jaga suhu kerja tetap sejuk.", "Gunakan laptop di permukaan datar dan keras agar aliran udara di sekitar baterai lancar."],
+      "pendinginan": ["Bersihkan debu pada kipas dan kisi ventilasi secara berkala.", "Ganti thermal paste prosesor setiap 12 sampai 24 bulan agar pembuangan panas optimal.", "Gunakan cooling pad atau penyangga belakang saat menjalankan beban berat."],
+      "storage": ["Pertahankan ruang kosong storage di atas 30% agar performa baca-tulis tetap stabil.", "Cadangkan data penting secara rutin ke penyimpanan eksternal atau cloud.", "Jika masih memakai HDD, pertimbangkan migrasi ke SSD untuk keandalan dan kecepatan lebih baik."],
+      "software": ["Pastikan pembaruan keamanan sistem operasi tetap aktif bila masih didukung.", "Evaluasi pembaruan sistem operasi atau sistem yang lebih ringan bila dukungan sudah habis.", "Perketat kehati-hatian saat membuka berkas atau memasang aplikasi baru jika patch keamanan berhenti."],
+      "performa": ["Tutup aplikasi latar belakang agar penggunaan RAM tidak terus-menerus melebihi 85%.", "Pertimbangkan penambahan kapasitas RAM jika aplikasi kerja makin berat.", "Buka-tutup layar dari bagian tengah dan segera periksa engsel bila terasa seret atau goyang."]
+    }
+  },
+  "part_resmi_merek": {
+    "hp": {
+      "Samsung": {"part": "Baterai Original Samsung Galaxy (SEIN / OEM)", "harga": "Rp140.000 - Rp600.000 (pasar OEM; resmi SSC SEIN hingga Rp600rb)"},
+      "Xiaomi": {"part": "Baterai Original Xiaomi / Redmi / POCO", "harga": "Rp90.000 - Rp450.000 (pasar OEM; resmi Mi Service s/d Rp450rb + jasa)"},
+      "Oppo": {"part": "Baterai Original OPPO", "harga": "Rp100.000 - Rp500.000 (pasar OEM; resmi OPPO s/d Rp500rb)"},
+      "Vivo": {"part": "Baterai Original vivo", "harga": "Rp85.000 - Rp400.000 (pasar OEM; resmi vivo s/d Rp400rb)"},
+      "Realme": {"part": "Baterai Original realme", "harga": "Rp90.000 - Rp500.000 (pasar OEM; resmi realme s/d Rp500rb)"},
+      "Infinix": {"part": "Baterai Original Resmi Infinix (Carlcare)", "harga": "Rp120.000 - Rp280.000 (Flat Price Resmi Carlcare + jasa)"},
+      "Tecno": {"part": "Baterai Original Resmi TECNO (Carlcare)", "harga": "Rp160.000 - Rp250.000 (Flat Price Resmi Carlcare + jasa)"},
+      "Apple": {"part": "Baterai Original Apple iPhone (AASP / OEM)", "harga": "Rp330.000 - Rp1.549.000 (pasar OEM; AASP resmi iBox/Digimap)"},
+      "Google": {"part": "Baterai Original Google Pixel", "harga": "Hubungi penyedia servis; harga dan ketersediaan bergantung negara/mitra"}
+    },
+    "panci_listrik": {
+      "Advance": {"part": "Panci Listrik Advance C18 / Seri Pengganti", "harga": "Rp80.000 - Rp244.000 (pasar ~Rp135rb)"},
+      "Maspion": {"part": "Maspion Alat Masak Listrik MEC2750", "harga": "Rp265.000 - Rp273.000"},
+      "BOLDe": {"part": "BOLDe Panci Listrik Fiesta Skillet EP-1202 (1.2L)", "harga": "Rp265.000"},
+      "Denpoo": {"part": "Denpoo Electric Pot / Thermos DEP 821 VT (5L)", "harga": "Rp419.900 - Rp473.000"},
+      "Han River": {"part": "Han River Panci Listrik 2-in-1 Multi Pot 18cm", "harga": "Rp85.000 - Rp118.000"},
+      "Gaabor": {"part": "Gaabor Panci Listrik Anti Lengket 3L (EC-30M01A)", "harga": "Rp199.000"},
+      "GOTO": {"part": "GOTO Ceramico Panci Listrik Fry Pan Keramik", "harga": "Rp126.900 - Rp150.000"},
+      "Cypruz": {"part": "Cypruz SC-0098 Slow Cooker Keramik 2L", "harga": "Rp419.000"},
+      "Samono": {"part": "Samono Panci Listrik Multi Cooker 1.5L (SW-DG04S)", "harga": "Rp180.998 (seri 2L SW-DG03 Rp348rb)"},
+      "GM Bear": {"part": "GM Bear Panci Listrik Fry Pan Electric 1692", "harga": "Rp288.608"}
+    },
+    "laptop": {
+      "HP": {"part": "Baterai Laptop HP HT03XL Original (HP 14 / Pavilion)", "harga": "Rp210.000 - Rp540.000 (harga pasar ~Rp540rb)", "part_elitebook": "Baterai Laptop HP EliteBook 830/835/840 G8 (CC03XL)", "harga_elitebook": "Rp250.000 - Rp450.000 (harga pasar Indonesia; CC03XL)"},
+      "Lenovo": {"part": "Baterai Laptop Lenovo ThinkPad / IdeaPad Original", "harga": "Rp250.000 - Rp450.000 (ThinkPad ~Rp310rb; IdeaPad Rp250rb-330rb)"},
+      "Asus": {"part": "Baterai Laptop ASUS Vivobook / A Series Original", "harga": "Rp230.000 - Rp550.000 (Vivobook pasaran ~Rp280rb)"},
+      "Acer": {"part": "Baterai Laptop Acer Aspire Original (AS16A5K)", "harga": "Rp190.000 - Rp450.000 (Aspire ~Rp265rb)"},
+      "Dell": {"part": "Baterai Laptop Dell Inspiron / Latitude Original", "harga": "Rp250.000 - Rp750.000 (pasar ~Rp699rb)"},
+      "Apple": {"part": "Baterai Apple MacBook Air / Pro Original", "harga": "Rp387.000 - Rp880.000 (pasar OEM; AASP resmi s/d Rp2,8jt)"},
+      "MSI": {"part": "Baterai Laptop MSI Original / Replacement", "harga": "Rp225.000 - Rp900.000 (tergantung seri)"},
+      "Axioo": {"part": "Baterai Laptop Axioo MyBook 14 Original", "harga": "Rp200.000 - Rp420.000 (MyBook 14 ~Rp289rb)"},
+      "Advan": {"part": "Tanyakan baterai yang sesuai dengan nomor model laptop Advan", "harga": "Hubungi layanan resmi Advan untuk nomor part, harga, dan ketersediaan"}
+    }
+  },
+  "rekomendasi_part": {
+    "hp": {
+      "baterai": [
+        {"part": "Baterai Original Resmi Merek", "gejala": "SoH <= 80%, baterai drop cepat, atau kembung", "kisaran_harga": "Rp140.000 - Rp600.000 (pasar OEM s/d resmi SSC)", "lingkup": "resmi_merek"},
+        {"part": "Charger Samsung 25W Power Adapter Original (EP-T2510)", "gejala": "Charger non-original atau pengisian tidak stabil/panas", "kisaran_harga": "Rp150.000 - Rp299.000 (resmi Samsung ID Rp299rb)"}
+      ],
+      "performa": [
+        {"part": "Kartu Memori SanDisk Ultra MicroSDXC 128GB", "gejala": "Storage internal penuh (<= 30%) sehingga HP melambat", "kisaran_harga": "Rp220.000 - Rp480.000 (pasar ~Rp372rb)"}
+      ],
+      "software": [
+        {"part": "Baterai Original & Cek Keamanan Perangkat Resmi", "gejala": "Update OS berakhir (perlu pisahkan akun sensitif & jaga kesehatan daya)", "kisaran_harga": "Rp140.000 - Rp600.000", "lingkup": "resmi_merek"}
+      ]
+    },
+    "panci_listrik": {
+      "kabel": [
+        {"part": "Kabel Power Panci Listrik 3 Lubang Standar SNI", "gejala": "Kabel panas, steker longgar, putus dalam, atau pin soket menghitam", "kisaran_harga": "Rp15.000 - Rp30.000 (pasar ~Rp15.500)"}
+      ],
+      "pemanas": [
+        {"part": "Thermostat Bimetal Panci Listrik (KSD301 250V 10A)", "gejala": "Panci cepat mati sebelum mendidih, tidak panas, atau gagal memutus otomatis", "kisaran_harga": "Rp3.500 - Rp15.000 (pasar ~Rp8.000)"},
+        {"part": "Saklar Switch On-Off Panci Listrik 220V", "gejala": "Tombol pengaturan mode I/II macet, tidak menyala, atau kontak kendur", "kisaran_harga": "Rp5.000 - Rp20.000 (pasar ~Rp18.500)"}
+      ],
+      "lapisan": [
+        {"part": "Citrun / Citric Acid Pembersih Kerak Panci (250g)", "gejala": "Kerak air atau noda gosong menempel dan menghambat transfer panas", "kisaran_harga": "Rp5.000 - Rp15.000 (pasar ~Rp14.500)"},
+        {"part": "Tutup Kaca Panci Serbaguna (18-20cm + Knop)", "gejala": "Tutup kaca asli pecah, retak, atau knop pegangan meleleh", "kisaran_harga": "Rp35.000 - Rp75.000 (pasar ~Rp39rb)"}
+      ],
+      "penggantian": [
+        {"part": "Panci Listrik Baru Pengganti Merek", "gejala": "Jika pelapis mengelupas parah atau biaya perbaikan >= 50% unit baru", "kisaran_harga": "Rp85.000 - Rp350.000", "lingkup": "resmi_merek"}
+      ]
+    },
+    "laptop": {
+      "baterai": [
+        {"part": "Baterai Original Laptop Resmi Merek", "gejala": "SoH <= 80% dan skenario ganti baterai menambah >= 6 bulan", "kisaran_harga": "Rp210.000 - Rp550.000 (harga pasar suku cadang laptop)", "lingkup": "resmi_merek"}
+      ],
+      "pendinginan": [
+        {"part": "Thermal Paste Arctic MX-4 4g Original", "gejala": "Belum ganti pasta > 12 bulan, kipas bising, atau sering overheat", "kisaran_harga": "Rp64.000 - Rp100.000 (Enterkomputer ~Rp65rb)"},
+        {"part": "Cooling Pad Laptop Fantech NC30 RGB (Pendingin Eksternal)", "gejala": "Suhu kerja hangat, ventilasi panas, atau beban rendering berat", "kisaran_harga": "Rp150.000 - Rp499.000 (Fantech NC30 Rp499rb)"}
+      ],
+      "storage": [
+        {"part": "Upgrade SSD NVMe 500GB (Kingston NV3 Gen4)", "gejala": "Masih memakai HDD atau ruang penyimpanan <= 30%", "kisaran_harga": "Rp1.000.000 - Rp1.950.000 (Enterkomputer Rp1.820.000)"},
+        {"part": "Upgrade SSD NVMe 500GB (Samsung 980 PCIe)", "gejala": "Butuh kapasitas lega dan kecepatan baca-tulis tinggi", "kisaran_harga": "Rp1.250.000 - Rp2.200.000 (pasar ~Rp2.195.000)"}
+      ],
+      "performa": [
+        {"part": "Upgrade RAM Laptop SODIMM DDR4 8GB (Kingston 3200MHz)", "gejala": "RAM <= 4 GB atau pemakaian RAM sering > 85%", "kisaran_harga": "Rp700.000 - Rp1.080.000 (pasar ~Rp1.076.000)"}
+      ]
+    }
+  },
+  "potensi_pemanfaatan": {
+    "hp": [
+      {"judul": "Alih Fungsi Utilitas Harian (Second-Life)", "skenario": "Bila update OS habis / baterai lemah tetapi layar & Wi-Fi masih menyala", "manfaat": "Jadikan kamera CCTV Wi-Fi rumah, modem tethering/hotspot tetap tercolok, pemutar musik, atau layar pemantau meja pintar."},
+      {"judul": "Kanibalisasi Sparepart & Sel Baterai Sehat", "skenario": "Bila mesin mati total namun layar, kamera, atau speaker masih utuh", "manfaat": "Modul LCD/OLED, kamera, dan speaker bernilai jual ke teknisi servis; sel Li-ion sehat dapat didaur ulang menjadi lampu darurat/power bank."},
+      {"judul": "Trade-In Resmi atau Setor E-Waste (Urban Mining)", "skenario": "Bila rusak berat, layar pecah parah, atau baterai kembung", "manfaat": "Lakukan wipe/hapus data lalu serahkan ke program tukar tambah atau drop box e-waste resmi agar logam berharga (emas, perak, tembaga, paladium) di PCB dipulihkan tanpa mencemari B3."}
+    ],
+    "panci_listrik": [
+      {"judul": "Alih Fungsi Aksesori & Wadah Non-Elektronik", "skenario": "Bila elemen listrik mati tetapi tutup kaca, sarangan kukusan, atau bodi masih utuh", "manfaat": "Tutup kaca tahan panas dan kukusan stainless bisa dipakai ulang bersama panci kompor biasa; wadah panci yang tidak bocor bisa menjadi pot tanaman hias atau wadah perkakas."},
+      {"judul": "Kanibal Kabel Power 3-Pin & Daur Ulang Logam", "skenario": "Bila panci bocor/mengelupas parah namun kabel atau komponen logam masih bernilai", "manfaat": "Kabel power 3-lubang dapat dipakai ulang untuk rice cooker/teko listrik; badan aluminium, pelat pemanas, dan stainless steel SUS 304 bernilai jual ke pengepul logam daur ulang."},
+      {"judul": "Serahkan Elemen & PCB Saklar ke Drop Box E-Waste", "skenario": "Bila dasar panci korsleting atau elemen pemanas hangus total", "manfaat": "Salurkan bagian pemanas, thermostat bimetal, dan kabel ke pengumpul e-waste berizin agar solder timah maupun plastik tahan panas diolah aman tanpa mencemari lingkungan."}
+    ],
+    "laptop": [
+      {"judul": "Jadikan Mini-Server Rumah / OS Ringan (Linux / ChromeOS Flex)", "skenario": "Bila baterai habis/OS Windows lama berhenti update tapi mesin normal", "manfaat": "Dipakai tersambung adaptor sebagai *home media/file server*, mesin ketik ringan, atau perangkat belajar anak sekolah/kuliah."},
+      {"judul": "Ekstraksi SSD, HDD, & RAM untuk Eksternal / Upgrade", "skenario": "Bila motherboard mati total atau engsel/layar rusak parah", "manfaat": "SSD/HDD internal bisa dilepas dan dimasukkan ke casing *enclosure* USB menjadi harddisk eksternal berkecepatan tinggi; keping RAM SODIMM bisa dipindahkan/dijual terpisah."},
+      {"judul": "Monitor Sekunder DIY & Daur Ulang PCB Resmi", "skenario": "Bila panel LCD masih utuh atau unit akhir masa pakai total", "manfaat": "Panel layar dapat dipasangi *controller board* menjadi monitor kedua; motherboard dan baterai diserahkan ke pengumpul e-waste berizin."}
+    ]
+  }
+}
